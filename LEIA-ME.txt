@@ -1,0 +1,24 @@
+GERADOR DE AVALIAÇÕES BNCC — pacote para servidor / instalação
+
+CONTEÚDO: index.html (app), manifest.webmanifest, sw.js, icons/. Mantenha tudo na mesma pasta.
+
+TESTAR NO SEU COMPUTADOR
+  python3 -m http.server 8080   (dentro desta pasta)  ->  abra http://localhost:8080
+  (localhost permite instalar como app sem https)
+
+COLOCAR NO AR (hospedagem estática, grátis)
+  - GitHub Pages / Netlify / Cloudflare Pages / Vercel: envie a pasta inteira.
+  - Nginx/Apache: copie a pasta para o diretório público do site.
+  - Obrigatório usar HTTPS para instalar no celular (todos os serviços acima já usam).
+
+INSTALAR COMO APP
+  - Chrome/Edge desktop: ícone de instalar na barra de endereço.
+  - Android (Chrome): menu ⋮ > Instalar app.   iPhone (Safari): Compartilhar > Adicionar à Tela de Início.
+  - Funciona offline depois da primeira visita. Banco e provas ficam salvos no navegador do aparelho
+    (use Exportar para backup/transferência entre aparelhos).
+
+OBSERVAÇÕES
+  - Imprimir (Ctrl+P) funciona no app hospedado/instalado; "Baixar PDF" funciona em qualquer lugar.
+  - A geração de questões por IA só funciona dentro do Claude; fora dele use o banco, a importação
+    (JSON ou texto colado) e a criação manual de questões.
+  - Para privado: use senha no servidor (ex.: Basic Auth) ou link não divulgado; o QR da aba Compartilhar aponta para o endereço onde o app estiver.
